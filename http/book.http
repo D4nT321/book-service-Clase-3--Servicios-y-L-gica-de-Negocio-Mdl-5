@@ -1,0 +1,30 @@
+### vemos libreria
+GET http://localHost:8080/api/books
+
+### creamos los libros
+POST http://localHost:8080/api/books
+Content-Type: application/json
+
+{
+    "isbn": "123456",
+    "titulo": "Programando Angular con Cesar ",
+    "autor": "Cesar Diaz"
+
+}
+
+### modificar un libro con la misma ruta del numero que se agrego en la creacion del libro 123456
+PUT http://localHost:8080/api/books/123456
+Content-Type: application/json
+
+{
+    "isbn": "123456",
+    "titulo": "Programando linux ",
+    "autor": "Cesar agusto vz"
+
+}
+
+### obtener por id
+GET http://localHost:8080/api/books/123456
+
+### eliminar por id
+DELETE http://localHost:8080/api/books/123456
